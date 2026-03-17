@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Digital Bus Ticket - ZimBus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d121b] dark:text-white transition-colors duration-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#e7ebf3] dark:border-gray-800 bg-white dark:bg-gray-900 px-10 py-3">
+<a href="index.html" class="flex items-center gap-4">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">directions_bus</span>
+</div>
+<h2 class="text-[#0d121b] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">ZimBus</h2>
+</a>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="flex items-center gap-9">
+<a class="text-[#0d121b] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="bookings.html">My Bookings</a>
+<a class="text-[#0d121b] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="search.html">Schedules</a>
+<a class="text-[#0d121b] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Support</a>
+</nav>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-blue-700 transition-colors">
+<span class="truncate">Sign Out</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border border-gray-200 dark:border-gray-700" data-alt="User profile avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD42jfZEZEVq_oJaC6ufWCukwmrvfFqrZglOfuih8bx66X6hXRcJpN7t8fMESjPN7KhSljXA-4i2YtNr7i6n1XQ7D5QKvb_NDq_qbetn6361VKN0VUpT50B_CkZXTKUnQJjfdncuyhMLUaZjCeKEHDx4Laq4VeTyv1hYtJsO3UoiqzVEfrEmNtdqdpKuqqpj3XplagvwXvhYfutkzpqb4Wu6vJa5ikEKlRxmBS33j8QLbrEPJ19Q80o5EJWNiI1NHsB6EocK1aiASw");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-8">
+<div class="layout-content-container flex flex-col max-w-[600px] flex-1 px-4">
+<nav class="flex flex-wrap gap-2 mb-6">
+<a class="text-primary text-sm font-medium leading-normal" href="index.html">Home</a>
+<span class="text-gray-400 text-sm font-medium leading-normal">/</span>
+<a class="text-primary text-sm font-medium leading-normal" href="bookings.html">My Bookings</a>
+<span class="text-gray-400 text-sm font-medium leading-normal">/</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm font-medium leading-normal">Ticket #ZIM8829</span>
+</nav>
+<div class="bg-white dark:bg-gray-900 rounded-xl shadow-sm border border-gray-200 dark:border-gray-800 overflow-hidden">
+<div class="bg-primary p-6 text-center text-white">
+<h1 class="text-2xl font-bold">Your Digital Ticket</h1>
+<p class="text-blue-100 text-sm mt-1">Harare to Bulawayo Express</p>
+</div>
+<div class="p-8 flex flex-col items-center border-b border-dashed border-gray-200 dark:border-gray-800 relative">
+<div class="absolute -left-3 -bottom-3 w-6 h-6 bg-background-light dark:bg-background-dark rounded-full border-r border-gray-200 dark:border-gray-800"></div>
+<div class="absolute -right-3 -bottom-3 w-6 h-6 bg-background-light dark:bg-background-dark rounded-full border-l border-gray-200 dark:border-gray-800"></div>
+<div class="w-48 h-48 bg-white p-2 rounded-lg border border-gray-100 mb-4 shadow-sm">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover" data-alt="Large QR code for ticket validation" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDR6JN8lyXfD9chmcZrSmZVybVXSBP_AaM4qYuHEsFY3sVJaNeDWsA8uyGPLklWaRAnAOzKN2wvNyMKMvBYEqDsz-k46aszZIicvX8VgNDulfgF_Bzz1Xe8Xg9iOcUReHZBLl1AbfEsO-me2EZa6JtM0Dh8fcDac8ki6hs3HoefoIDao8uYLcwdTk2qAEEEa_GJZTpWMEdirv4T_RUAKJ3NZLD8rUZhKESCWS0ZSj4o2xwinFUiltFcFXwJ6Wpik8VAsoGUPpnRYhw");'></div>
+</div>
+<div class="bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+                                PAID
+                            </div>
+<p class="mt-6 text-gray-500 dark:text-gray-400 text-sm text-center font-medium max-w-[280px]">
+                                Show this to the conductor at the bus door for boarding.
+                            </p>
+</div>
+<div class="p-8 grid grid-cols-2 gap-y-6 gap-x-8">
+<div>
+<p class="text-gray-400 dark:text-gray-500 text-xs font-bold uppercase tracking-widest">Booking Ref</p>
+<p class="text-lg font-bold text-[#0d121b] dark:text-white mt-1">ZIM8829-4402</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 text-xs font-bold uppercase tracking-widest">Operator</p>
+<p class="text-lg font-bold text-[#0d121b] dark:text-white mt-1">Intercape Path</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 text-xs font-bold uppercase tracking-widest">Passenger Name</p>
+<p class="text-lg font-bold text-[#0d121b] dark:text-white mt-1">Tafadzwa Moyo</p>
+</div>
+<div>
+<p class="text-gray-400 dark:text-gray-500 text-xs font-bold uppercase tracking-widest">Seat Number</p>
+<p class="text-lg font-bold text-[#0d121b] dark:text-white mt-1">12B (Window)</p>
+</div>
+<div class="col-span-2">
+<p class="text-gray-400 dark:text-gray-500 text-xs font-bold uppercase tracking-widest">Pickup Point</p>
+<div class="flex items-start gap-2 mt-1">
+<span class="material-symbols-outlined text-primary mt-1">location_on</span>
+<div>
+<p class="text-lg font-bold text-[#0d121b] dark:text-white leading-tight">Roadport Terminal</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Harare CBD, Robert Mugabe Way</p>
+</div>
+</div>
+</div>
+</div>
+<div class="p-4 bg-gray-50 dark:bg-gray-800/50 flex justify-center border-t border-gray-200 dark:border-gray-800">
+<div class="flex gap-4">
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg text-primary bg-primary/10 font-bold text-sm hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-lg">download</span>
+                                    Download PDF
+                                </button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg text-primary bg-primary/10 font-bold text-sm hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-lg">share</span>
+                                    Share Ticket
+                                </button>
+</div>
+</div>
+</div>
+<div class="mt-8 bg-white dark:bg-gray-900 rounded-xl p-6 border border-gray-200 dark:border-gray-800">
+<h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">info</span>
+                            Important Information
+                        </h3>
+<ul class="space-y-3">
+<li class="flex gap-3 text-sm text-gray-600 dark:text-gray-400">
+<span class="material-symbols-outlined text-primary text-base">schedule</span>
+                                Please arrive at Roadport at least 30 minutes before departure (08:30 AM).
+                            </li>
+<li class="flex gap-3 text-sm text-gray-600 dark:text-gray-400">
+<span class="material-symbols-outlined text-primary text-base">luggage</span>
+                                20kg free luggage allowance. Excess weight may be charged separately.
+                            </li>
+<li class="flex gap-3 text-sm text-gray-600 dark:text-gray-400">
+<span class="material-symbols-outlined text-primary text-base">badge</span>
+                                Keep your National ID or Passport ready for verification.
+                            </li>
+</ul>
+</div>
+<div class="mt-8 mb-12 flex justify-center">
+<div class="w-full h-40 rounded-xl overflow-hidden border border-gray-200 dark:border-gray-800 shadow-sm relative">
+<div class="absolute inset-0 bg-center bg-no-repeat bg-cover" data-alt="Map showing Roadport Terminal location in Harare" data-location="Harare" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDeuSwRCEwNhxBZmOoPYKV1XpMNzbTRm5tsuh24LR-zJD2ItxZHFS9ilVup_B4aq_0rFeYxJ9Pexr0vUVLJbLM9JM12WLi1odC1HM98hmxmbREpyqQ7JI0Ke3SqF_0FrqPKCxSn8vlcmyQ5rhJEeryT4hfws7g2kNzlVjpaNtleU0R2bCB7beh0F3tEQDrqs2qnB-Ql7SYNQIdzwvPj-riJurbnEHx3wixF87Ji3FZQndYIqYP9-_GGBy9bRYhAbj4Ijcyb0Q6c118");'></div>
+<div class="absolute inset-0 bg-black/10"></div>
+<div class="absolute bottom-4 left-4 bg-white dark:bg-gray-900 px-3 py-1.5 rounded shadow-lg text-xs font-bold">
+                                Map: Roadport Terminal
+                            </div>
+</div>
+</div>
+</div>
+</main>
+<footer class="mt-auto py-10 px-10 border-t border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 text-center text-gray-500 dark:text-gray-400 text-sm">
+<p>© 2024 ZimBus Zimbabwe. All rights reserved.</p>
+<div class="flex justify-center gap-6 mt-4">
+<a class="hover:text-primary" href="#">Terms of Service</a>
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Help Center</a>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

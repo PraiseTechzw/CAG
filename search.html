@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Available Bus Trips - ZimBus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header Section -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark px-10 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<a href="index.html" class="flex items-center gap-4 text-primary">
+<div class="size-6">
+<span class="material-symbols-outlined text-3xl">directions_bus</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">ZimBus</h2>
+</a>
+<label class="flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-slate-500 flex border-none bg-slate-100 dark:bg-slate-800 items-center justify-center pl-4 rounded-l-lg border-r-0">
+<span class="material-symbols-outlined text-xl">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-slate-900 dark:text-white focus:outline-0 focus:ring-0 border-none bg-slate-100 dark:bg-slate-800 focus:border-none h-full placeholder:text-slate-500 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal" placeholder="Search routes..." value=""/>
+</div>
+</label>
+</div>
+<div class="flex flex-1 justify-end gap-8 items-center">
+<nav class="flex items-center gap-9">
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="bookings.html">My Bookings</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Schedules</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Operators</a>
+<a class="text-slate-700 dark:text-slate-300 text-sm font-medium hover:text-primary transition-colors" href="#">Support</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em]">
+                        Sign In
+                    </button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-slate-200 dark:border-slate-700" data-alt="User profile avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBMRlgYCD6zkxzI68dDx80mQmcpvm9rlNvxMs8TYU8C8ljc2ZszVVLYvXy0ZERPeHnSC12b-WVStA9qMbyssWW4BdbgfPs3cvkSSAVnrfTV6y4Mdi6GrZby2GwGxgv2kJ3GRSIE0e6uHWAgzCT56xitpybw3kt8T8lVbENi8clRwQBJNIeycJbkKrsbLd4jGRMdiK4SqDDKuK8O1YElr3fEQtj6bHzN5bw5F-DG_-s7BeutrD_CbKECLg06RohBjNYGDPDVvUqMHVg");'></div>
+</div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-8">
+<div class="layout-content-container flex flex-col max-w-[1024px] flex-1 px-6">
+<!-- Breadcrumbs -->
+<nav class="flex flex-wrap gap-2 items-center mb-4">
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium" href="index.html">Home</a>
+<span class="material-symbols-outlined text-slate-400 text-sm leading-none">chevron_right</span>
+<span class="text-slate-900 dark:text-white text-sm font-medium">Search Results</span>
+</nav>
+<!-- Search Info -->
+<div class="flex flex-wrap justify-between items-end gap-4 mb-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-[-0.033em]">Harare <span class="text-primary">→</span> Bulawayo</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg flex items-center gap-2">
+<span class="material-symbols-outlined">calendar_today</span> 24 Oct 2023 
+                            <span class="mx-2">•</span>
+<span class="material-symbols-outlined">person</span> 2 Passengers
+                        </p>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-bold shadow-sm">
+<span class="material-symbols-outlined text-sm">edit</span> Modify Search
+                    </button>
+</div>
+<!-- Filters -->
+<div class="flex gap-3 mb-8 overflow-x-auto pb-2 no-scrollbar">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-slate-800 px-4 border border-slate-200 dark:border-slate-700 hover:border-primary transition-colors">
+<span class="text-slate-900 dark:text-white text-sm font-medium">Morning (4AM-11AM)</span>
+<span class="material-symbols-outlined text-lg">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-slate-800 px-4 border border-slate-200 dark:border-slate-700 hover:border-primary transition-colors">
+<span class="text-slate-900 dark:text-white text-sm font-medium">USD Pricing Only</span>
+<span class="material-symbols-outlined text-lg">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white dark:bg-slate-800 px-4 border border-slate-200 dark:border-slate-700 hover:border-primary transition-colors">
+<span class="text-slate-900 dark:text-white text-sm font-medium">AC Coaches</span>
+<span class="material-symbols-outlined text-lg">keyboard_arrow_down</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/10 px-4 border border-primary/30">
+<span class="text-primary text-sm font-bold">Top Rated</span>
+<span class="material-symbols-outlined text-lg text-primary">check</span>
+</button>
+</div>
+<!-- Results List -->
+<div class="flex flex-col gap-6">
+<!-- Trip Card 1 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-slate-100 dark:border-slate-800 flex flex-col md:flex-row transition-all hover:shadow-lg">
+<div class="md:w-64 h-48 md:h-auto bg-center bg-no-repeat bg-cover relative" data-alt="Modern luxury coach bus on highway" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAOEa3OIu2JtCgXXRVH_h49oMxJUe4Ivcb0S-Snmw1L3QOAlhrBsJNm_YI7w7nN0siM9t_v5u8sk5pZRb6Af9KQGx3eNVFyPQJIqUqEpqRmQgmvixHjxbKr4mWlZGvhxOJt4cy-7JumDa67r8X2IwzHykG_1_L2Z8bpUd67n4-bm0Bbh6jWPyjZCli97bLtgm4LSgW-57tbypeeEGJfMGSztKZNFZAdSe4724VyMDwKMyUOUqtpadT05QHgf0Q3ukXhiVbJNIitZjA");'>
+<div class="absolute top-4 left-4 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">FASTEST</div>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-black text-slate-900 dark:text-white">Inter-Africa Express</h3>
+<p class="text-slate-500 text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-yellow-500 fill-1">star</span> 4.8 (1.2k reviews) • Luxury Coach
+                                    </p>
+</div>
+<div class="text-right">
+<p class="text-2xl font-black text-primary">$25.00</p>
+<p class="text-slate-500 text-xs font-medium">~ 325,000 ZWL</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mb-6">
+<div class="flex flex-col">
+<span class="text-lg font-bold text-slate-900 dark:text-white">08:00 AM</span>
+<span class="text-xs text-slate-500">Mbare Musika</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-1">
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">6h 00m</span>
+<div class="w-full h-[2px] bg-slate-200 dark:bg-slate-700 relative">
+<div class="absolute -top-1 left-0 size-2 rounded-full bg-slate-300"></div>
+<div class="absolute -top-1 right-0 size-2 rounded-full bg-primary"></div>
+</div>
+<span class="text-[10px] text-slate-400">Direct Route</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="text-lg font-bold text-slate-900 dark:text-white">02:00 PM</span>
+<span class="text-xs text-slate-500">Bulawayo City Center</span>
+</div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-800 pt-4">
+<div class="flex gap-4">
+<span class="flex items-center gap-1 text-xs text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">
+<span class="material-symbols-outlined text-sm">ac_unit</span> AC
+                                    </span>
+<span class="flex items-center gap-1 text-xs text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">
+<span class="material-symbols-outlined text-sm">wifi</span> WiFi
+                                    </span>
+<span class="flex items-center gap-1 text-xs text-orange-600 bg-orange-50 dark:bg-orange-950/30 px-2 py-1 rounded font-bold">
+<span class="material-symbols-outlined text-sm">event_seat</span> 12 Seats Left
+                                    </span>
+</div>
+<button onclick="navigate('select-seat.html')" aria-label="Select this trip" class="flex min-w-[120px] items-center justify-center rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 hover:bg-blue-700 transition-all">
+                                    Select Trip
+                                </button>
+</div>
+</div>
+</div>
+<!-- Trip Card 2 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-slate-100 dark:border-slate-800 flex flex-col md:flex-row transition-all hover:shadow-lg">
+<div class="md:w-64 h-48 md:h-auto bg-center bg-no-repeat bg-cover relative" data-alt="Red long distance passenger bus" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCU487ORkdAk5i7u1GzrZdlQ_6i9m9OKSRygfmj_fJ4JGCsznk22aVQUlE0j9GsB9zJtbG1qyZoYFmT55V8QjQVSmr8C9q2iiJxf8vGDBUqri7zDZ65N3aRB9uQR6zvcOp8zgJXxFjepp78ZlwGcyvEj_GySvqXfz_zP3xrF-Ys8uD_FQvLYaDIiUPALT8upEGuqGzrteX0Kql3h6nlHSJ-CZKShQLwXT4Ea_ER_ukfjbKH8boPOf9ldf2m1Q7PGnMR-ZgLHo4zvho");'>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-black text-slate-900 dark:text-white">Mukumba Brothers</h3>
+<p class="text-slate-500 text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-yellow-500 fill-1">star</span> 4.5 (850 reviews) • Standard Coach
+                                    </p>
+</div>
+<div class="text-right">
+<p class="text-2xl font-black text-primary">$20.00</p>
+<p class="text-slate-500 text-xs font-medium">~ 260,000 ZWL</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mb-6">
+<div class="flex flex-col">
+<span class="text-lg font-bold text-slate-900 dark:text-white">06:30 AM</span>
+<span class="text-xs text-slate-500">Mbare Musika</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-1">
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">7h 30m</span>
+<div class="w-full h-[2px] bg-slate-200 dark:bg-slate-700 relative">
+<div class="absolute -top-1 left-0 size-2 rounded-full bg-slate-300"></div>
+<div class="absolute -top-1 left-1/2 -translate-x-1/2 size-2 rounded-full bg-slate-300"></div>
+<div class="absolute -top-1 right-0 size-2 rounded-full bg-primary"></div>
+</div>
+<span class="text-[10px] text-slate-400">1 Stop (Gweru)</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="text-lg font-bold text-slate-900 dark:text-white">02:00 PM</span>
+<span class="text-xs text-slate-500">Bulawayo Intercity Terminus</span>
+</div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-800 pt-4">
+<div class="flex gap-4">
+<span class="flex items-center gap-1 text-xs text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">
+<span class="material-symbols-outlined text-sm">usb</span> Charging
+                                    </span>
+<span class="flex items-center gap-1 text-xs text-green-600 bg-green-50 dark:bg-green-950/30 px-2 py-1 rounded font-bold">
+<span class="material-symbols-outlined text-sm">event_seat</span> 42 Seats Left
+                                    </span>
+</div>
+<button onclick="navigate('select-seat.html')" aria-label="Select this trip" class="flex min-w-[120px] items-center justify-center rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 hover:bg-blue-700 transition-all">
+                                    Select Trip
+                                </button>
+</div>
+</div>
+</div>
+<!-- Trip Card 3 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-slate-100 dark:border-slate-800 flex flex-col md:flex-row transition-all hover:shadow-lg">
+<div class="md:w-64 h-48 md:h-auto bg-center bg-no-repeat bg-cover relative" data-alt="Blue executive coach for intercity travel" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0xvFBoYjeKAx1PQPOPzTBKSsUd13iYeQa2fNsmt83S5HaNKM4IJNlGYD4ImUzidflaSN6IRQziK4f3vS_tLNUitB0OC6oapZ6QDPi8lnSQlPS9VINxa51lys8_DT5vVmGcl0P5D9EK3965CivLLCV3POgyrB_FgU7X0HLgHerI6rJ9VZuCM5hDSQl-pNtvovuAHWHAN_Z14BQ7-yEaS2iG2ND-c_ZGyJCupFiEO3qZtKwKbbyE9pxtVcRHPh5iUsn_vrAougQHbo");'>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-between">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-black text-slate-900 dark:text-white">City Link</h3>
+<p class="text-slate-500 text-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm text-yellow-500 fill-1">star</span> 4.9 (2.1k reviews) • Executive Class
+                                    </p>
+</div>
+<div class="text-right">
+<p class="text-2xl font-black text-primary">$35.00</p>
+<p class="text-slate-500 text-xs font-medium">~ 455,000 ZWL</p>
+</div>
+</div>
+<div class="flex items-center gap-8 mb-6">
+<div class="flex flex-col">
+<span class="text-lg font-bold text-slate-900 dark:text-white">10:00 AM</span>
+<span class="text-xs text-slate-500">Showgrounds</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-1">
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">5h 45m</span>
+<div class="w-full h-[2px] bg-slate-200 dark:bg-slate-700 relative">
+<div class="absolute -top-1 left-0 size-2 rounded-full bg-slate-300"></div>
+<div class="absolute -top-1 right-0 size-2 rounded-full bg-primary"></div>
+</div>
+<span class="text-[10px] text-slate-400">Non-stop Executive</span>
+</div>
+<div class="flex flex-col text-right">
+<span class="text-lg font-bold text-slate-900 dark:text-white">03:45 PM</span>
+<span class="text-xs text-slate-500">Rainbow Hotel Bulawayo</span>
+</div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-800 pt-4">
+<div class="flex gap-4">
+<span class="flex items-center gap-1 text-xs text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">
+<span class="material-symbols-outlined text-sm">restaurant</span> Refreshments
+                                    </span>
+<span class="flex items-center gap-1 text-xs text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">
+<span class="material-symbols-outlined text-sm">chair</span> Reclining
+                                    </span>
+<span class="flex items-center gap-1 text-xs text-orange-600 bg-orange-50 dark:bg-orange-950/30 px-2 py-1 rounded font-bold">
+<span class="material-symbols-outlined text-sm">event_seat</span> Only 4 Left!
+                                    </span>
+</div>
+<button onclick="navigate('select-seat.html')" aria-label="Select this trip" class="flex min-w-[120px] items-center justify-center rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 hover:bg-blue-700 transition-all">
+                                    Select Trip
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination / Footer Note -->
+<div class="mt-12 mb-20 text-center">
+<p class="text-slate-500 text-sm">Showing 1-3 of 12 available trips for October 24, 2023</p>
+<div class="flex justify-center gap-2 mt-4">
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 font-bold text-primary">1</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800">2</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800">3</button>
+<button class="size-10 flex items-center justify-center rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

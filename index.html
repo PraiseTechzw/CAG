@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bus Search Home - ZimBus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#0d121b] dark:text-gray-100 font-display transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between border-b border-solid border-[#e7ebf3] dark:border-gray-800 px-6 md:px-20 py-4 bg-white dark:bg-background-dark sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">directions_bus</span>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-tight dark:text-white">ZimBus</h2>
+</div>
+<div class="flex flex-1 justify-end items-center gap-6">
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="bookings.html">My Bookings</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Help</a>
+</nav>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-blue-700 transition-all">
+<span>Sign In</span>
+</button>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center">
+<div class="w-full max-w-[1200px] px-4 py-8 md:py-16">
+<div class="mb-12 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-4">
+<span class="material-symbols-outlined text-sm">verified</span>
+<span>Zimbabwe's Trusted Booking Platform</span>
+</div>
+<h1 class="text-4xl md:text-6xl font-black leading-tight tracking-tight mb-4 dark:text-white">
+                            Reliable Intercity Travel
+                        </h1>
+<p class="text-base md:text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+                            Book affordable bus tickets from Harare hubs like Roadport and Copacabana to Bulawayo, Mutare, and beyond.
+                        </p>
+</div>
+<div class="bg-white dark:bg-gray-900 rounded-xl shadow-xl p-6 md:p-8 border border-[#e7ebf3] dark:border-gray-800">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-gray-700 dark:text-gray-300">From</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary">location_on</span>
+<input class="w-full pl-10 pr-4 py-4 rounded-lg border border-[#cfd7e7] dark:border-gray-700 dark:bg-gray-800 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-base" placeholder="Roadport, Harare" type="text"/>
+</div>
+<div class="flex flex-wrap gap-2 mt-2">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary/10 hover:text-primary transition-colors">Copacabana</button>
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary/10 hover:text-primary transition-colors">Mbare</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-gray-700 dark:text-gray-300">To</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary">near_me</span>
+<input class="w-full pl-10 pr-4 py-4 rounded-lg border border-[#cfd7e7] dark:border-gray-700 dark:bg-gray-800 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-base" placeholder="Bulawayo City Center" type="text"/>
+</div>
+<div class="flex flex-wrap gap-2 mt-2">
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary/10 hover:text-primary transition-colors">Gweru</button>
+<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary/10 hover:text-primary transition-colors">Mutare</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-gray-700 dark:text-gray-300">Travel Date</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary">calendar_today</span>
+<input class="w-full pl-10 pr-4 py-4 rounded-lg border border-[#cfd7e7] dark:border-gray-700 dark:bg-gray-800 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-base" type="date"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-sm font-bold text-gray-700 dark:text-gray-300">Passengers</label>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary">person</span>
+<select class="w-full pl-10 pr-4 py-4 rounded-lg border border-[#cfd7e7] dark:border-gray-700 dark:bg-gray-800 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-base appearance-none">
+<option>1 Passenger</option>
+<option>2 Passengers</option>
+<option>3 Passengers</option>
+<option>4+ Passengers</option>
+</select>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<button onclick="navigate('search.html')" aria-label="Search for buses" class="w-full md:w-auto md:min-w-[240px] flex items-center justify-center gap-2 py-4 px-8 bg-primary text-white font-bold text-lg rounded-lg shadow-lg hover:bg-blue-700 transition-all">
+<span class="material-symbols-outlined">search</span>
+                                Search Buses
+                            </button>
+</div>
+</div>
+<section class="mt-20">
+<h3 class="text-2xl font-bold mb-8 dark:text-white">Why book with ZimBus?</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-white dark:bg-gray-900 border border-[#e7ebf3] dark:border-gray-800 shadow-sm">
+<div class="size-12 rounded-lg bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<h4 class="font-bold text-lg">Verified Operators</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">We only partner with established local bus companies with a track record of safety.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-white dark:bg-gray-900 border border-[#e7ebf3] dark:border-gray-800 shadow-sm">
+<div class="size-12 rounded-lg bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<h4 class="font-bold text-lg">Local Payments</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">Pay easily using EcoCash, InnBucks, or Zipit. Fast and secure local transactions.</p>
+</div>
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-white dark:bg-gray-900 border border-[#e7ebf3] dark:border-gray-800 shadow-sm">
+<div class="size-12 rounded-lg bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">support_agent</span>
+</div>
+<h4 class="font-bold text-lg">24/7 Local Support</h4>
+<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">Our team in Harare is always ready to assist you with your booking or travel issues.</p>
+</div>
+</div>
+</section>
+<div class="mt-20 rounded-2xl overflow-hidden relative min-h-[300px] flex items-center px-10">
+<div class="absolute inset-0 bg-primary/90 z-0"></div>
+<div class="absolute inset-0 z-0 opacity-20 bg-cover bg-center" data-alt="Abstract map pattern of Zimbabwe" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWQNS2BEeGrxQixo1auWBMUzZQaRyv38UaaOmDrH-mS6-KFfQyBMDdcXe7sM9__zQfxL3qT6Q1PyfOfXSVxQnwVDfasNc5vqOPHbNBn8aNEADQ5mRU9MRDXAr6m-Mea8Pc07ltTHghHvyDNXozICh2ySrfHzwHDsGPQLKyRjaNq9C3Qg28TUNBZIef5AoFQZJOUZwSX7qE7My0AMk4FA9yrN8bDLETRKOYGSKHGe_RUItlaFaen5ACcxI97GspNXRaCOr-PwJMHmQ');"></div>
+<div class="relative z-10 max-w-xl text-white">
+<h3 class="text-3xl font-black mb-4">Save on Every Trip</h3>
+<p class="text-lg opacity-90 mb-6">Join our ZimBus Loyalty program and earn points for every kilometer you travel. Exchange points for free tickets!</p>
+<button class="bg-white text-primary font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition-colors">Join Now</button>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-white dark:bg-gray-950 border-t border-[#e7ebf3] dark:border-gray-800 px-6 py-12">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-2xl">directions_bus</span>
+<h2 class="text-xl font-bold dark:text-white">ZimBus</h2>
+</div>
+<p class="text-sm text-gray-500 dark:text-gray-400">Making intercity travel easier for every Zimbabwean.</p>
+</div>
+<div>
+<h5 class="font-bold mb-4 dark:text-white">Top Routes</h5>
+<ul class="text-sm text-gray-500 dark:text-gray-400 space-y-2">
+<li><a class="hover:text-primary" href="search.html?route=hrebula">Harare to Bulawayo</a></li>
+<li><a class="hover:text-primary" href="search.html?route=hremut">Harare to Mutare</a></li>
+<li><a class="hover:text-primary" href="search.html?route=bulgwe">Bulawayo to Gweru</a></li>
+<li><a class="hover:text-primary" href="search.html?route=hremas">Harare to Masvingo</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-4 dark:text-white">Support</h5>
+<ul class="text-sm text-gray-500 dark:text-gray-400 space-y-2">
+<li><a class="hover:text-primary" href="#">Help Center</a></li>
+<li><a class="hover:text-primary" href="#">Terms of Service</a></li>
+<li><a class="hover:text-primary" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary" href="conductor.html">Conductor Log-In</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold mb-4 dark:text-white">Contact</h5>
+<ul class="text-sm text-gray-500 dark:text-gray-400 space-y-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">mail</span> support@zimbus.co.zw</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">phone</span> +263 77 123 4567</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-xs">location_on</span> Roadport, Harare</li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-12 pt-8 border-t border-[#e7ebf3] dark:border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-gray-400">© 2024 ZimBus Technology. All rights reserved.</p>
+<div class="flex items-center gap-4">
+<div class="size-8 rounded bg-gray-100 dark:bg-gray-800 flex items-center justify-center grayscale hover:grayscale-0 cursor-pointer">
+<img class="h-4" data-alt="EcoCash Payment Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj4KiaAy2FtMVrDYScNe79ime5zURp8BJxA4qEP3gcVS_7Uj3gZmtm5XZkG2qk2U-OAns-EvWVxuZWdAwbxvtavk0d3k0bQLmO_bxoLuajWrDWdNttmoC6QOHvVhqYSqWAI5nh0mnvB1c-lUewZqSBhL2lqGw1rcPXBYfdBiwHKNQDI-5a9F99O2SrGwp1p8VSl3uLHA5-htnwaHfpK-4s3a4S8Xw5bgE5a5xjr8ERkw4WIVuNhs9nhkYeuUdcCD1HegrMCD2kaNE"/>
+</div>
+<div class="size-8 rounded bg-gray-100 dark:bg-gray-800 flex items-center justify-center grayscale hover:grayscale-0 cursor-pointer">
+<img class="h-4" data-alt="InnBucks Payment Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy_bZht3EMFXT44mhU8_qnPiPwIGnZ1rIU295oLLEQKUcEic_HTXUbN_TESHC54S27rQxYY7tRT9KR7xkA-xdE2TAjzaJJI1mH266nU7alSpoqtZZ8SNBaSaPylFGzg-_VxfcsvzJzEYo2cfw5zWTU4ZKs7VR69I2icog6O_VmiWL1jT9WnZalS7M_Hb-xA2g3deWd3t5wTWSju6xBgWwmR5q81wF-1hPF7xqwAQWxsAePmaNR67YoZJdYmExkcCqw0Cxvxk3ayoU"/>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Bookings | ZimBus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="assets/css/style.css" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1152d4",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-6 md:px-20 py-3 sticky top-0 z-50">
+<a href="index.html" class="flex items-center gap-4 text-primary">
+<div class="size-8 flex items-center justify-center bg-primary rounded-lg text-white">
+<span class="material-symbols-outlined">directions_bus</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-tight">ZimBus</h2>
+</a>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-semibold transition-colors" href="index.html">Home</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary pb-1" href="bookings.html">My Bookings</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-semibold transition-colors" href="search.html">Schedules</a>
+<a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-semibold transition-colors" href="#">Support</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full size-10 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary/20" data-alt="User profile picture of a smiling man" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBabjwFL7zyjBvmUgNhzgRtGhKxthUuu6seXvQRuJCvXiqX7YYNhj0fWnPXvXtZrgf_ISQ9_VJf58NsgFsMPGLVAAfMTW8Ss2verw7uGm1KHH2JQiGcumrADnlxy_pvb0y2iZZ3exc5P5XHkh-O1AGfYNmFaHwFCJiTq85SQf81fiWowYKNx7cDnLbsT0NhsLZEnAE7dheBr58YmpOE54dLMbWuiLnOT03d2dU2CYQvcTEOfXsdGzU9XCV_gisjvk2jmNLiGMtJrbw");'></div>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-[1200px] mx-auto w-full px-6 md:px-10 py-10">
+<!-- Page Header -->
+<div class="flex flex-col gap-2 mb-8">
+<h1 class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-tight">My Bookings</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg">Manage your upcoming journeys and view your travel history across Zimbabwe.</p>
+</div>
+<!-- Tabs -->
+<div class="mb-6">
+<div class="flex border-b border-slate-200 dark:border-slate-800 gap-8">
+<a class="flex items-center gap-2 border-b-4 border-primary text-primary pb-4 font-bold" href="#">
+<span class="material-symbols-outlined text-[20px]">upcoming</span>
+                            Upcoming
+                        </a>
+<a class="flex items-center gap-2 border-b-4 border-transparent text-slate-500 dark:text-slate-400 pb-4 font-bold hover:text-slate-700 dark:hover:text-slate-200" href="#">
+<span class="material-symbols-outlined text-[20px]">history</span>
+                            Past
+                        </a>
+</div>
+</div>
+<!-- Booking Cards List -->
+<div class="flex flex-col gap-6">
+<!-- Trip Card 1 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all flex flex-col md:flex-row">
+<div class="w-full md:w-64 h-48 md:h-auto bg-center bg-no-repeat bg-cover relative" data-alt="Luxury intercity bus on a highway in Zimbabwe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBJNO8OlR5asOQR0wQZujeeM0ehVTlSlGxfbU2LSbjm7jMYJ9ONK2xhkmMaKbwLivuIfiAIcKslSoUXeGGvqKueJJHxl3BmiNsBI9gPJ556zgJcVIF1tzPVw05tlz-OImahihIHOqj_HZdaF3uGgwiRaUzGl8rvcHrFNJ6TQuujij1DNjQ-oQm1gqiPc5it2hIjjR4wYjb9EslSd0BZTeFIGaODmoRXKd6FytPoEa5gQ2iH3TXWEDlmNkAc5PbnWXfZbnX1KOye-_k");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent md:hidden"></div>
+<div class="absolute bottom-4 left-4 md:hidden">
+<span class="bg-primary text-white text-xs font-bold px-2 py-1 rounded">Confirmed</span>
+</div>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Harare <span class="text-primary px-2">→</span> Bulawayo</h3>
+<span class="hidden md:block bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Confirmed</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">calendar_today</span>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-tighter">Date &amp; Time</p>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Fri, 24 May 2024 • 08:00 AM</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">airline_seat_recline_extra</span>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-tighter">Coach &amp; Seat</p>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Intercape • Seat 12B</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">location_on</span>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-tighter">Departure Point</p>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Roadport Terminal, Harare</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">confirmation_number</span>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-tighter">Ticket ID</p>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">ZB-48293-HY</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-3 mt-8 pt-6 border-t border-slate-100 dark:border-slate-800">
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 bg-primary text-white px-6 py-2.5 rounded-lg font-bold hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                                    Download Ticket
+                                </button>
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-6 py-2.5 rounded-lg font-bold hover:bg-red-50 dark:hover:bg-red-900/20 hover:text-red-600 transition-colors">
+<span class="material-symbols-outlined text-[20px]">cancel</span>
+                                    Cancel Trip
+                                </button>
+</div>
+</div>
+</div>
+<!-- Trip Card 2 -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl overflow-hidden shadow-sm border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all flex flex-col md:flex-row">
+<div class="w-full md:w-64 h-48 md:h-auto bg-center bg-no-repeat bg-cover relative" data-alt="Scenic road trip view of Zimbabwean landscape" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSNR181nmkiKstP7h95zpq_giQwF9Wmz2zeZtajsr3mJ6Kn_aZ7ZqYGCbun36dgdCJOF4AUUHZjU-1nkI_-2Tp77Riu_9EkGVNjUUa1OSYJ5gu3YqLgtSZa98EX2Jdv1ZXxiN3A7fznB7rd8YdVc5wKWZRVQZ2uwN7IfFiZIdnWolhcyexMlWP92KNWgpxIWir9x9u2R-6qgdBedJqq7fQk5oBXMmcvcX3FZ2VQyZsg-utZ_75XmTu6Xi3UJe05BQQbzkjnE4H1vc");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent md:hidden"></div>
+<div class="absolute bottom-4 left-4 md:hidden">
+<span class="bg-primary text-white text-xs font-bold px-2 py-1 rounded">Confirmed</span>
+</div>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-between">
+<div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Gweru <span class="text-primary px-2">→</span> Mutare</h3>
+<span class="hidden md:block bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Confirmed</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">calendar_today</span>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-tighter">Date &amp; Time</p>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Wed, 29 May 2024 • 10:30 AM</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">airline_seat_recline_extra</span>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-tighter">Coach &amp; Seat</p>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Zupco Premium • Seat 04C</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">location_on</span>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-tighter">Departure Point</p>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Gweru Main Rank</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">confirmation_number</span>
+<div>
+<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-tighter">Ticket ID</p>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">ZB-99104-GM</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-3 mt-8 pt-6 border-t border-slate-100 dark:border-slate-800">
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 bg-primary text-white px-6 py-2.5 rounded-lg font-bold hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                                    Download Ticket
+                                </button>
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-6 py-2.5 rounded-lg font-bold hover:bg-red-50 dark:hover:bg-red-900/20 hover:text-red-600 transition-colors">
+<span class="material-symbols-outlined text-[20px]">cancel</span>
+                                    Cancel Trip
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Refund Policy Modal / Popup (Visible for demonstration) -->
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm">
+<div class="bg-white dark:bg-slate-900 w-full max-w-md rounded-2xl shadow-2xl overflow-hidden animate-in fade-in zoom-in duration-300">
+<div class="p-6">
+<div class="size-12 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-3xl">warning</span>
+</div>
+<h2 class="text-2xl font-black text-slate-900 dark:text-white mb-2">Cancel your trip?</h2>
+<p class="text-slate-600 dark:text-slate-400 mb-6 font-medium">We understand plans change. Here is how our refund policy works in simple terms:</p>
+<div class="space-y-4 mb-8">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-green-600 dark:text-green-500 shrink-0">check_circle</span>
+<div>
+<p class="font-bold text-slate-800 dark:text-slate-200">Full Refund (100%)</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Cancel more than 24 hours before your bus leaves.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-amber-500 shrink-0">info</span>
+<div>
+<p class="font-bold text-slate-800 dark:text-slate-200">Partial Refund (75%)</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Cancel between 12 and 24 hours before departure.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-red-500 shrink-0">cancel</span>
+<div>
+<p class="font-bold text-slate-800 dark:text-slate-200">No Refund</p>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Cancellations within 12 hours of travel cannot be refunded.</p>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full bg-red-600 hover:bg-red-700 text-white font-black py-4 rounded-xl transition-colors shadow-lg shadow-red-200 dark:shadow-none">
+                                Yes, Cancel and Refund
+                            </button>
+<button class="w-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-bold py-4 rounded-xl transition-colors">
+                                No, Keep my Booking
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-10 mt-10">
+<div class="max-w-[1200px] mx-auto px-6 md:px-10 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-3 text-slate-400">
+<div class="size-6 flex items-center justify-center bg-slate-400 rounded text-white">
+<span class="material-symbols-outlined text-[16px]">directions_bus</span>
+</div>
+<span class="font-bold text-slate-600 dark:text-slate-300">© 2024 ZimBus Travel</span>
+</div>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-primary transition-colors text-sm font-medium" href="#">Terms</a>
+<a class="text-slate-500 hover:text-primary transition-colors text-sm font-medium" href="#">Privacy</a>
+<a class="text-slate-500 hover:text-primary transition-colors text-sm font-medium" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>
