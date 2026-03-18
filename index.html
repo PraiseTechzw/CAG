@@ -3,7 +3,7 @@
 <html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Bus Search Home - ZimBus</title>
+<title>Bus Search Home - Inter Africa</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -18,85 +18,112 @@
 <div class="text-primary flex items-center justify-center">
 <span class="material-symbols-outlined text-3xl">directions_bus</span>
 </div>
-<h2 class="text-xl font-bold leading-tight tracking-tight dark:text-white">ZimBus</h2>
+<h2 class="text-xl font-bold dark:text-white">Inter Africa</h2>
 </div>
-<div class="flex flex-1 justify-end items-center gap-6">
-<nav class="hidden md:flex items-center gap-8">
-<a class="text-sm font-medium hover:text-primary transition-colors" href="bookings.html">My Bookings</a>
-<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Help</a>
-</nav>
+<div class="flex flex-wrap gap-10">
+    <div class="flex flex-col gap-4">
+        <h3 class="font-bold uppercase text-xs tracking-widest text-primary">Company</h3>
+        <a href="help.html" class="text-sm font-medium opacity-60 hover:opacity-100 hover:text-primary transition-all">About Us</a>
+        <a href="help.html" class="text-sm font-medium opacity-60 hover:opacity-100 hover:text-primary transition-all">Contact</a>
+        <a href="conductor.html" class="text-sm font-medium opacity-60 hover:opacity-100 hover:text-primary transition-all">Operator Log-In</a>
+    </div>
+    <div class="flex flex-col gap-4">
+        <h3 class="font-bold uppercase text-xs tracking-widest text-primary">Legal</h3>
+        <a href="#" class="text-sm font-medium opacity-60 hover:opacity-100 hover:text-primary transition-all">Privacy Policy</a>
+        <a href="#" class="text-sm font-medium opacity-60 hover:opacity-100 hover:text-primary transition-all">Terms of Service</a>
+    </div>
+</div>
 <button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold shadow-sm hover:bg-blue-700 transition-all">
 <span>Sign In</span>
 </button>
 </div>
 </header>
 <main class="flex flex-1 flex-col items-center">
+<!-- Hero Section -->
+<section class="relative h-[600px] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+        <img src="assets/img/hero.png" alt="Inter Africa Coach" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-primary-dark/80 to-transparent"></div>
+    </div>
+    
+    <div class="relative z-10 w-full max-w-6xl px-6 md:px-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div class="animate-fade-in">
+            <h1 class="text-4xl md:text-6xl font-black text-white leading-tight mb-6 animate-fade-in">
+                Travel Zimbabwe in <span class="text-highlight">Safety</span> and Comfort
+            </h1>
+            <p class="text-lg text-blue-100 mb-8 max-w-md">
+                Experience the gold standard of intercity travel with Inter Africa. Safe, reliable, and comfortable journeys every time.
+            </p>
+            <div class="flex flex-wrap gap-4">
+                <div class="flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-white text-sm">
+                    <span class="material-symbols-outlined text-blue-400">verified</span> Certified Operators
+                </div>
+                <div class="flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-white text-sm">
+                    <span class="material-symbols-outlined text-blue-400">schedule</span> On-time Policy
+                </div>
+            </div>
+        </div>
+
+        <!-- Search Box -->
+        <div class="glass p-8 rounded-3xl shadow-2xl animate-fade-in" style="animation-delay: 0.2s">
+            <div class="flex items-center justify-between mb-8">
+                <div class="flex gap-4">
+                    <button class="text-primary font-bold border-b-2 border-primary pb-1 transition-all">One Way</button>
+                    <button class="text-gray-500 font-medium hover:text-primary pb-1 transition-all">Round Trip</button>
+                </div>
+                <div class="text-xs text-gray-500 font-medium bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full">
+                    Best Prices Guaranteed
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex flex-col gap-2">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider ml-1">From</label>
+                        <div class="flex items-center gap-3 bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 hover-lift transition-all">
+                            <span class="material-symbols-outlined text-primary">location_on</span>
+                            <input type="text" placeholder="Departure City" class="w-full bg-transparent border-none focus:ring-0 text-sm font-medium" value="Harare (Roadport)">
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2 relative">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider ml-1">To</label>
+                        <div class="flex items-center gap-3 bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 hover-lift transition-all">
+                            <span class="material-symbols-outlined text-primary">near_me</span>
+                            <input type="text" placeholder="Destination City" class="w-full bg-transparent border-none focus:ring-0 text-sm font-medium" value="Bulawayo">
+                        </div>
+                        <button class="absolute right-[-10px] bottom-[15px] p-2 bg-white dark:bg-gray-800 shadow-lg rounded-full text-primary hover:rotate-180 transition-all duration-500 z-10">
+                            <span class="material-symbols-outlined">sync</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex flex-col gap-2">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider ml-1">Date</label>
+                        <div class="flex items-center gap-3 bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 hover-lift transition-all">
+                            <span class="material-symbols-outlined text-primary">calendar_today</span>
+                            <input type="date" class="w-full bg-transparent border-none focus:ring-0 text-sm font-medium">
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-2">
+                        <label class="text-xs font-bold text-gray-400 uppercase tracking-wider ml-1">Passengers</label>
+                        <div class="flex items-center gap-3 bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 hover-lift transition-all">
+                            <span class="material-symbols-outlined text-primary">person</span>
+                            <input type="number" value="1" min="1" class="w-full bg-transparent border-none focus:ring-0 text-sm font-medium">
+                        </div>
+                    </div>
+                </div>
+
+                <button onclick="navigate('search.html')" aria-label="Search for buses" class="w-full bg-gradient-to-r from-accent to-accent-dark text-white font-bold text-lg py-4 rounded-xl shadow-lg shadow-accent/30 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center gap-3 mt-4">
+                    <span class="material-symbols-outlined">search</span> Search Available Buses
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
 <div class="w-full max-w-[1200px] px-4 py-8 md:py-16">
-<div class="mb-12 text-center">
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-4">
-<span class="material-symbols-outlined text-sm">verified</span>
-<span>Zimbabwe's Trusted Booking Platform</span>
-</div>
-<h1 class="text-4xl md:text-6xl font-black leading-tight tracking-tight mb-4 dark:text-white">
-                            Reliable Intercity Travel
-                        </h1>
-<p class="text-base md:text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-                            Book affordable bus tickets from Harare hubs like Roadport and Copacabana to Bulawayo, Mutare, and beyond.
-                        </p>
-</div>
-<div class="bg-white dark:bg-gray-900 rounded-xl shadow-xl p-6 md:p-8 border border-[#e7ebf3] dark:border-gray-800">
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-<div class="flex flex-col gap-2">
-<label class="text-sm font-bold text-gray-700 dark:text-gray-300">From</label>
-<div class="relative group">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary">location_on</span>
-<input class="w-full pl-10 pr-4 py-4 rounded-lg border border-[#cfd7e7] dark:border-gray-700 dark:bg-gray-800 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-base" placeholder="Roadport, Harare" type="text"/>
-</div>
-<div class="flex flex-wrap gap-2 mt-2">
-<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary/10 hover:text-primary transition-colors">Copacabana</button>
-<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary/10 hover:text-primary transition-colors">Mbare</button>
-</div>
-</div>
-<div class="flex flex-col gap-2">
-<label class="text-sm font-bold text-gray-700 dark:text-gray-300">To</label>
-<div class="relative group">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary">near_me</span>
-<input class="w-full pl-10 pr-4 py-4 rounded-lg border border-[#cfd7e7] dark:border-gray-700 dark:bg-gray-800 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-base" placeholder="Bulawayo City Center" type="text"/>
-</div>
-<div class="flex flex-wrap gap-2 mt-2">
-<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary/10 hover:text-primary transition-colors">Gweru</button>
-<button class="px-3 py-1 text-xs font-medium rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary/10 hover:text-primary transition-colors">Mutare</button>
-</div>
-</div>
-<div class="flex flex-col gap-2">
-<label class="text-sm font-bold text-gray-700 dark:text-gray-300">Travel Date</label>
-<div class="relative group">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary">calendar_today</span>
-<input class="w-full pl-10 pr-4 py-4 rounded-lg border border-[#cfd7e7] dark:border-gray-700 dark:bg-gray-800 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-base" type="date"/>
-</div>
-</div>
-<div class="flex flex-col gap-2">
-<label class="text-sm font-bold text-gray-700 dark:text-gray-300">Passengers</label>
-<div class="relative group">
-<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-primary">person</span>
-<select class="w-full pl-10 pr-4 py-4 rounded-lg border border-[#cfd7e7] dark:border-gray-700 dark:bg-gray-800 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-base appearance-none">
-<option>1 Passenger</option>
-<option>2 Passengers</option>
-<option>3 Passengers</option>
-<option>4+ Passengers</option>
-</select>
-</div>
-</div>
-</div>
-<div class="mt-8">
-<button onclick="navigate('search.html')" aria-label="Search for buses" class="w-full md:w-auto md:min-w-[240px] flex items-center justify-center gap-2 py-4 px-8 bg-primary text-white font-bold text-lg rounded-lg shadow-lg hover:bg-blue-700 transition-all">
-<span class="material-symbols-outlined">search</span>
-                                Search Buses
-                            </button>
-</div>
-</div>
 <section class="mt-20">
-<h3 class="text-2xl font-bold mb-8 dark:text-white">Why book with ZimBus?</h3>
+<h3 class="text-2xl font-bold mb-8 dark:text-white">Why book with Inter Africa?</h3>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 <div class="flex flex-col gap-4 p-6 rounded-xl bg-white dark:bg-gray-900 border border-[#e7ebf3] dark:border-gray-800 shadow-sm">
 <div class="size-12 rounded-lg bg-blue-50 dark:bg-blue-900/20 text-primary flex items-center justify-center">
@@ -126,7 +153,8 @@
 <div class="absolute inset-0 z-0 opacity-20 bg-cover bg-center" data-alt="Abstract map pattern of Zimbabwe" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWQNS2BEeGrxQixo1auWBMUzZQaRyv38UaaOmDrH-mS6-KFfQyBMDdcXe7sM9__zQfxL3qT6Q1PyfOfXSVxQnwVDfasNc5vqOPHbNBn8aNEADQ5mRU9MRDXAr6m-Mea8Pc07ltTHghHvyDNXozICh2ySrfHzwHDsGPQLKyRjaNq9C3Qg28TUNBZIef5AoFQZJOUZwSX7qE7My0AMk4FA9yrN8bDLETRKOYGSKHGe_RUItlaFaen5ACcxI97GspNXRaCOr-PwJMHmQ');"></div>
 <div class="relative z-10 max-w-xl text-white">
 <h3 class="text-3xl font-black mb-4">Save on Every Trip</h3>
-<p class="text-lg opacity-90 mb-6">Join our ZimBus Loyalty program and earn points for every kilometer you travel. Exchange points for free tickets!</p>
+<p class="text-lg opacity-90 mb-6 font-medium">Join our Inter Africa Rewards program and earn points for every kilometer you travel. Exchange points for free tickets!</p>
+<button class="bg-white text-primary font-bold py-3 px-8 rounded-full hover:bg-blue-50 transition-all shadow-lg">Sign Up Now</button>
 <button class="bg-white text-primary font-bold py-3 px-8 rounded-lg hover:bg-gray-100 transition-colors">Join Now</button>
 </div>
 </div>
@@ -169,7 +197,7 @@
 </div>
 </div>
 <div class="max-w-[1200px] mx-auto mt-12 pt-8 border-t border-[#e7ebf3] dark:border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
-<p class="text-xs text-gray-400">© 2024 ZimBus Technology. All rights reserved.</p>
+<p class="text-xs text-gray-400">© 2026 Inter Africa Zimbabwe. All rights reserved.</p>
 <div class="flex items-center gap-4">
 <div class="size-8 rounded bg-gray-100 dark:bg-gray-800 flex items-center justify-center grayscale hover:grayscale-0 cursor-pointer">
 <img class="h-4" data-alt="EcoCash Payment Logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj4KiaAy2FtMVrDYScNe79ime5zURp8BJxA4qEP3gcVS_7Uj3gZmtm5XZkG2qk2U-OAns-EvWVxuZWdAwbxvtavk0d3k0bQLmO_bxoLuajWrDWdNttmoC6QOHvVhqYSqWAI5nh0mnvB1c-lUewZqSBhL2lqGw1rcPXBYfdBiwHKNQDI-5a9F99O2SrGwp1p8VSl3uLHA5-htnwaHfpK-4s3a4S8Xw5bgE5a5xjr8ERkw4WIVuNhs9nhkYeuUdcCD1HegrMCD2kaNE"/>

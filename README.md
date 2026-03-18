@@ -1,52 +1,57 @@
-# ZimBus - Zimbabwe's Trusted Booking Platform
+# Inter Africa - Zimbabwe's Premier Coach Service
 
-ZimBus is a professional intercity bus booking platform tailored for the Zimbabwean market. It provides a seamless experience for travelers to book tickets between major hubs like Harare (Roadport, Copacabana), Bulawayo, Mutare, and more.
+Inter Africa is the leading intercity bus booking platform tailored for the Zimbabwean market. We provide a gold-standard experience for travelers booking luxury coach services between major hubs like Harare, Bulawayo, Mutare, and the rest of the region.
 
-![ZimBus Logo](https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/directions_bus/default/24px.svg)
+![Inter Africa Hero](assets/img/hero.png)
 
-## 🚀 Features
+## 🌟 Premium Features
 
-- **Route Search**: Find available trips between major Zimbabwean cities.
-- **Seat Selection**: Interactive bus layout to choose your preferred seat.
-- **Digital Tickets**: Generate and manage digital boarding passes with QR codes.
-- **Operator Dashboard**: Dedicated conductor view for passenger boarding and manifest management.
-- **Local Payments**: Integrated support for EcoCash, InnBucks, and local payment methods.
-- **Dark Mode**: Premium SaaS aesthetic with full dark/light mode support.
+- **Luxury Search**: Find premium coach trips with verified seating.
+- **Vibrant Seating**: Interactive, gradient-enhanced bus layouts for seat selection.
+- **Smart Tickets**: High-fidelity digital boarding passes with QR dynamic verification.
+- **Operator Suite**: Advanced conductor tools for manifest management and real-time boarding.
+- **Local Payment Core**: Seamless integration for EcoCash, InnBucks, and local currencies.
+- **Next-Gen UI**: Modern glassmorphism design with dark mode support.
 
 ## 🛠️ Technology Stack
 
-- **HTML5**: Semantic structure for accessibility.
-- **Tailwind CSS**: Modern, utility-first styling for a premium look.
-- **Vanilla JavaScript**: Lightweight, framework-free interactive components.
-- **Google Fonts & Material Symbols**: Professional typography and iconography.
+- **HTML5 & Semantic UI**: Structured for high performance and accessibility.
+- **Tailwind CSS 3.0**: Premium utility-first styling with custom glassmorphism.
+- **Vanilla JavaScript**: Lightweight, reactive components without the overhead of frameworks.
+- **Google Fonts (Outfit & Inter)**: Cutting-edge typography for a tech-forward feel.
 
 ## 📂 Project Structure
 
 ```text
-zimbus/
+inter-africa/
 ├── assets/
-│   ├── css/        # Global stylesheets
-│   ├── js/         # Shared JavaScript logic
-│   └── img/        # Optimized project assets
-├── index.html      # Home Page
-├── search.html     # Search Results
-├── select-seat.html# Interactive Seat Selection
-├── ticket.html     # Digital Ticket View
-├── bookings.html   # User Booking History
-└── conductor.html  # Conductor/Operator Dashboard
+│   ├── css/        # Enhanced stylesheets (style.css)
+│   ├── js/         # Shared logic (app.js)
+│   └── img/        # Premium brand assets (hero.png)
+├── index.html      # Home Experience
+├── search.html     # Search Interface
+├── select-seat.html# Premium Seat Selection
+├── ticket.html     # Digital Boarding Pass
+├── bookings.html   # User Travel History
+├── signin.html     # Authentication
+├── signup.html     # Registration
+├── help.html       # Support Center
+└── conductor.html  # Operator Dashboard
 ```
 
-## 💻 Getting Started
+## 💻 Get Started
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/zimbus.git
+   git clone https://github.com/your-username/inter-africa.git
    ```
-2. Open `index.html` in your favorite web browser.
+
+2. Open `index.html` in your web browser to experience the premium interface.
 
 ## 📄 License
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
-Built with ❤️ for Zimbabwe.
+
+Built for the future of Zimbabwean travel.

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Center - Inter Africa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+    <!-- Header -->
+    <header class="flex items-center justify-between border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-[#0a192f] px-6 md:px-10 py-4 sticky top-0 z-50">
+        <a href="index.html" class="flex items-center gap-4 text-primary">
+            <div class="size-8 flex items-center justify-center bg-primary rounded-lg text-white">
+                <span class="material-symbols-outlined">directions_bus</span>
+            </div>
+            <h2 class="text-xl font-bold">Inter Africa</h2>
+        </a>
+        <nav class="hidden md:flex items-center gap-8">
+            <a href="index.html" class="text-sm font-medium hover:text-primary transition-all">Home</a>
+            <a href="bookings.html" class="text-sm font-medium hover:text-primary transition-all">My Bookings</a>
+            <a href="signin.html" class="text-sm font-bold bg-gradient-to-r from-accent to-accent-dark text-white px-5 py-2.5 rounded-xl hover:scale-105 transition-all shadow-lg shadow-accent/20">Sign In</a>
+        </nav>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-16 animate-fade-in">
+        <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-black mb-4">How can we help?</h1>
+            <p class="text-gray-500 dark:text-gray-400 text-lg">Search our help center or browse common questions below.</p>
+            <div class="mt-8 relative max-w-2xl mx-auto">
+                <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">search</span>
+                <input type="text" placeholder="Search for 'refund', 'seat layout', etc." class="w-full pl-12 pr-6 py-4 rounded-2xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 focus:ring-2 focus:ring-primary/20 outline-none shadow-lg">
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+            <div class="glass p-6 rounded-2xl text-center hover-lift transition-all">
+                <span class="material-symbols-outlined text-primary text-4xl mb-4">confirmation_number</span>
+                <h3 class="font-bold mb-2">My Ticket</h3>
+                <p class="text-sm text-gray-500">How to download or print your digital ticket.</p>
+            </div>
+            <div class="glass p-6 rounded-2xl text-center hover-lift transition-all">
+                <span class="material-symbols-outlined text-primary text-4xl mb-4">payments</span>
+                <h3 class="font-bold mb-2">Payments</h3>
+                <p class="text-sm text-gray-500">Issues with EcoCash, InnBucks, or refunds.</p>
+            </div>
+            <div class="glass p-6 rounded-2xl text-center hover-lift transition-all">
+                <span class="material-symbols-outlined text-primary text-4xl mb-4">support_agent</span>
+                <h3 class="font-bold mb-2">Live Support</h3>
+                <p class="text-sm text-gray-500">Chat with our team 24/7 for urgent help.</p>
+            </div>
+        </div>
+
+        <section class="space-y-4">
+            <h2 class="text-2xl font-bold mb-6">Frequently Asked Questions</h2>
+            <div class="glass p-6 rounded-2xl">
+                <h3 class="font-bold flex justify-between items-center cursor-pointer">
+                    Can I change my travel date?
+                    <span class="material-symbols-outlined text-gray-400">expand_more</span>
+                </h3>
+            </div>
+            <div class="glass p-6 rounded-2xl">
+                <h3 class="font-bold flex justify-between items-center cursor-pointer">
+                    What is the luggage allowance?
+                    <span class="material-symbols-outlined text-gray-400">expand_more</span>
+                </h3>
+            </div>
+            <div class="glass p-6 rounded-2xl">
+                <h3 class="font-bold flex justify-between items-center cursor-pointer">
+                    How do I refund my ticket?
+                    <span class="material-symbols-outlined text-gray-400">expand_more</span>
+                </h3>
+            </div>
+        </section>
+
+        <section class="mt-20 bg-primary rounded-3xl p-10 text-white text-center shadow-xl shadow-primary/30">
+            <h2 class="text-3xl font-black mb-4">Still need help?</h2>
+            <p class="opacity-90 mb-8 max-w-md mx-auto">Our contact centers in Harare, Bulawayo, and Mutare are ready to assist you.</p>
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="tel:+26312345678" class="flex items-center gap-2 bg-white/10 hover:bg-white/20 px-6 py-3 rounded-xl transition-all">
+                    <span class="material-symbols-outlined">phone</span> +263 77 123 4567
+                </a>
+                <a href="mailto:support@interafrica.co.zw" class="flex items-center gap-2 bg-white/10 hover:bg-white/20 px-6 py-3 rounded-xl transition-all">
+                    <span class="material-symbols-outlined">mail</span> support@interafrica.co.zw
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-10 text-center text-gray-400 text-xs border-t border-gray-100 dark:border-gray-800 mt-20">
+        © 2026 Inter Africa Zimbabwe. All rights reserved.
+    </footer>
+</body>
+</html>

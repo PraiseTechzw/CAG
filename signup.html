@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Inter Africa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <script src="assets/js/app.js" defer></script>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex items-center justify-center p-6">
+    <div class="w-full max-w-xl animate-fade-in">
+        <div class="flex flex-col items-center mb-10 text-center">
+            <a href="index.html" class="flex items-center gap-3 text-primary mb-6">
+                <div class="size-12 flex items-center justify-center bg-primary/10 rounded-2xl">
+                    <span class="material-symbols-outlined text-primary text-3xl">directions_bus</span>
+                </div>
+                <h1 class="text-3xl font-black tracking-tight dark:text-white font-display">Inter Africa</h1>
+            </a>
+            <h2 class="text-2xl font-bold dark:text-white">Join the Premium Network</h2>
+            <p class="text-gray-500 dark:text-gray-400 mt-2">Start your journey with the best intercity service in Zimbabwe</p>
+        </div>
+
+        <div class="glass p-8 rounded-3xl shadow-xl">
+            <form class="space-y-6" onsubmit="event.preventDefault(); navigate('index.html');">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-gray-700 dark:text-gray-300 ml-1">First Name</label>
+                        <div class="flex items-center gap-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+                            <input type="text" required placeholder="John" class="w-full bg-transparent border-none focus:ring-0 text-gray-900 dark:text-white text-sm">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-gray-700 dark:text-gray-300 ml-1">Last Name</label>
+                        <div class="flex items-center gap-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+                            <input type="text" required placeholder="Doe" class="w-full bg-transparent border-none focus:ring-0 text-gray-900 dark:text-white text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-bold text-gray-700 dark:text-gray-300 ml-1">Email Address</label>
+                    <div class="flex items-center gap-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+                        <span class="material-symbols-outlined text-gray-400">mail</span>
+                        <input type="email" required placeholder="name@example.com" class="w-full bg-transparent border-none focus:ring-0 text-gray-900 dark:text-white text-sm">
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-sm font-bold text-gray-700 dark:text-gray-300 ml-1">Phone Number</label>
+                    <div class="flex items-center gap-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+                        <span class="text-gray-400 text-sm font-bold border-r pr-3">+263</span>
+                        <input type="tel" required placeholder="771234567" class="w-full bg-transparent border-none focus:ring-0 text-gray-900 dark:text-white text-sm">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-gray-700 dark:text-gray-300 ml-1">Password</label>
+                        <div class="flex items-center gap-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+                            <span class="material-symbols-outlined text-gray-400">lock</span>
+                            <input type="password" required placeholder="••••••••" class="w-full bg-transparent border-none focus:ring-0 text-gray-900 dark:text-white text-sm">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-sm font-bold text-gray-700 dark:text-gray-300 ml-1">Confirm Password</label>
+                        <div class="flex items-center gap-3 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl px-4 py-3 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
+                            <span class="material-symbols-outlined text-gray-400">lock</span>
+                            <input type="password" required placeholder="••••••••" class="w-full bg-transparent border-none focus:ring-0 text-gray-900 dark:text-white text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-start gap-2 ml-1">
+                    <input type="checkbox" required id="terms" class="mt-1 w-4 h-4 rounded border-gray-300 text-primary focus:ring-primary">
+                    <label for="terms" class="text-sm text-gray-600 dark:text-gray-400">
+                        I agree to the <a href="#" class="text-primary font-bold hover:underline">Terms of Service</a> and <a href="#" class="text-primary font-bold hover:underline">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="w-full bg-gradient-to-r from-accent to-accent-dark text-white font-bold py-4 rounded-xl shadow-lg shadow-accent/30 hover:scale-[1.02] active:scale-[0.98] transition-all">
+                    Create Account
+                </button>
+            </form>
+        </div>
+
+        <p class="text-center mt-8 text-gray-600 dark:text-gray-400">
+            Already have an account? 
+            <a href="signin.html" class="text-primary font-bold hover:underline">Sign In</a>
+        </p>
+    </div>
+</body>
+</html>

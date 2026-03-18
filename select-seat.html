@@ -3,7 +3,7 @@
 <html class="light" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Select Your Seats - ZimBus Connect</title>
+<title>Select Your Seats - Inter Africa Connect</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -27,10 +27,12 @@
         }
     </script>
 <style>
-        .seat-booked { background-color: #d1d5db; color: #9ca3af; cursor: not-allowed; }
-        .seat-available { background-color: #ffffff; border: 2px solid #e5e7eb; color: #374151; }
-        .seat-selected { background-color: #22c55e; border: 2px solid #16a34a; color: white; }
+        .seat-booked { background: linear-gradient(145deg, #d1d5db, #e5e7eb); color: #9ca3af; cursor: not-allowed; }
+        .seat-available { background: white; border: 1.5px solid #e2e8f0; color: #475569; }
+        .seat-available:hover { border-color: var(--primary); transform: scale(1.05); }
+        .seat-selected { background: linear-gradient(135deg, #22c55e, #16a34a); border: none; color: white; box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3); }
     </style>
+    <script src="assets/js/app.js" defer></script>
 </head>
 <body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
 <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
@@ -41,7 +43,7 @@
 <div class="size-8 flex items-center justify-center bg-primary rounded-lg text-white">
 <span class="material-symbols-outlined">directions_bus</span>
 </div>
-<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight">ZimBus Connect</h2>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight">Inter Africa Connect</h2>
 </a>
 <div class="flex flex-1 justify-end gap-8 items-center">
 <div class="hidden md:flex items-center gap-9">
@@ -187,7 +189,7 @@
 </div>
 </div>
 </div>
-<button onclick="window.location.href='ticket.html'" class="w-full md:w-auto bg-primary hover:bg-primary/90 text-white font-bold py-4 px-12 rounded-xl transition-all shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
+<button onclick="navigate('ticket.html')" aria-label="Proceed to payment" class="w-full md:w-auto bg-gradient-to-r from-accent to-accent-dark hover:scale-105 text-white font-bold py-4 px-12 rounded-2xl transition-all shadow-xl shadow-accent/30 flex items-center justify-center gap-2">
                         Continue to Passenger Details
                         <span class="material-symbols-outlined">arrow_forward</span>
 </button>
